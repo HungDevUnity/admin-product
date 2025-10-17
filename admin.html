@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Trang quản trị</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Quản trị hệ thống</h1>
+    <button id="logoutBtn">Đăng xuất</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Quản lý người dùng</h2>
+      <form id="userForm">
+        <input type="hidden" id="userId" />
+        <input type="text" id="userName" placeholder="Họ tên" required />
+        <input type="email" id="userEmail" placeholder="Email" required />
+        <select id="userRole">
+          <option value="user">User</option>
+          <option value="admin">Admin</option>
+        </select>
+        <button type="submit">Thêm / Cập nhật</button>
+      </form>
+      <table id="userTable">
+        <thead>
+          <tr><th>Họ tên</th><th>Email</th><th>Vai trò</th><th>Hành động</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Quản lý sản phẩm</h2>
+      <form id="productForm">
+        <input type="hidden" id="productId" />
+        <input type="text" id="productName" placeholder="Tên sản phẩm" required />
+        <input type="number" id="productPrice" placeholder="Giá" required />
+        <textarea id="productDesc" placeholder="Mô tả"></textarea>
+        <input type="text" id="productImg" placeholder="URL Ảnh" />
+        <button type="submit">Thêm / Cập nhật</button>
+      </form>
+      <table id="productTable">
+        <thead>
+          <tr><th>Tên</th><th>Giá</th><th>Mô tả</th><th>Ảnh</th><th>Hành động</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
