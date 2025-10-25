@@ -1,17 +1,31 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <title>Trang chủ</title>
-  <link rel="stylesheet" href="style.css" />
-  <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <title>Trang chủ - Người dùng</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="home.js" defer></script>
 </head>
 <body>
   <header>
-    <h1>Trang chủ</h1>
+    <h1>Cửa hàng</h1>
     <button id="logoutBtn">Đăng xuất</button>
   </header>
 
-  <main id="productList" class="card-container"></main>
+  <main>
+    <section id="productList" class="product-grid"></section>
+
+    <section id="cartSection">
+      <h2>Giỏ hàng</h2>
+      <table id="cartTable">
+        <thead>
+          <tr><th>Tên</th><th>Giá</th><th>Xóa</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <p><b>Tổng tiền:</b> <span id="totalPrice">0</span>₫</p>
+      <button id="checkoutBtn">Thanh toán</button>
+    </section>
+  </main>
 </body>
 </html>
